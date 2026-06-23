@@ -1,0 +1,116 @@
+transaction_id,timestamp,product_name,amount,customer_email
+TXN-C-3094,2026-06-07 13:58:33,Wireless Mouse,50.0,user_590@example.com
+TXN-C-3064,2026-06-09 03:28:31,USB-C Hub,70.0,user_574@example.com
+TXN-C-3019,2026-06-02 04:40:33,Ergonomic Office Chair,500.0,user_523@example.com
+TXN-C-3081,2026-06-03 05:52:47,USB-C Hub,35.0,user_559@example.com
+TXN-C-3090,2026-06-12 10:19:09,Wireless Mouse,25.0,user_505@example.com
+TXN-C-3069,2026-06-20 09:22:39,Mechanical Keyboard,160.0,user_529@example.com
+TXN-C-3106,2026-06-02 18:22:48,USB-C Hub,70.0,user_551@example.com
+TXN-C-3061,2026-06-06 07:17:07,Ergonomic Office Chair,500.0,user_513@example.com
+TXN-C-3050,2026-06-15 12:49:35,USB-C Hub,70.0,user_503@example.com
+TXN-C-3020,2026-06-02 20:02:56,USB-C Hub,70.0,user_559@example.com
+TXN-C-3021,2026-06-05 23:12:39,USB-C Hub,35.0,user_518@example.com
+TXN-C-3046,2026-06-10 15:12:30,USB-C Hub,70.0,user_543@example.com
+,2026-06-11 05:53:53,Mechanical Keyboard,80.0,user_521@example.com
+TXN-C-3002,2026-06-08 18:46:31,Wireless Mouse,25.0,user_571@example.com
+TXN-C-3088,2026-06-15 21:01:14,Mechanical Keyboard,80.0,user_532@example.com
+TXN-C-3025,2026-06-02 12:43:47,Ergonomic Office Chair,500.0,user_525@example.com
+TXN-C-3007,2026-06-03 18:15:36,Wireless Mouse,50.0,user_596@example.com
+TXN-C-3018,2026-06-05 04:35:23,Ergonomic Office Chair,250.0,user_555@example.com
+TXN-C-3003,2026-06-13 06:33:44,Mechanical Keyboard,80.0,user_561@example.com
+TXN-C-3044,2026-06-15 21:55:05,Wireless Mouse,50.0,user_539@example.com
+TXN-C-3041,2026-06-08 19:33:58,Mechanical Keyboard,80.0,user_531@example.com
+TXN-C-3012,2026-06-15 03:21:25,Wireless Mouse,25.0,user_565@example.com
+TXN-C-3093,2026-06-19 10:44:42,USB-C Hub,35.0,user_589@example.com
+TXN-C-3048,2026-06-16 07:01:45,Ergonomic Office Chair,250.0,user_519@example.com
+TXN-C-3026,2026-06-11 03:16:49,Ergonomic Office Chair,500.0,user_573@example.com
+TXN-C-3055,2026-06-20 19:46:20,Ergonomic Office Chair,500.0,user_501@example.com
+TXN-C-3079,2026-06-05 23:48:45,Mechanical Keyboard,80.0,user_522@example.com
+TXN-C-3038,2026-06-02 20:26:52,Wireless Mouse,25.0,user_593@example.com
+TXN-C-3057,2026-06-05 09:35:43,Wireless Mouse,25.0,user_582@example.com
+,2026-06-04 09:24:46,Noise Cancelling Headphones,150.0,user_590@example.com
+TXN-C-3100,2026-06-01 17:55:28,Ergonomic Office Chair,250.0,user_502@example.com
+TXN-C-3034,2026-06-01 13:48:59,Mechanical Keyboard,80.0,user_515@example.com
+TXN-C-3004,2026-06-06 15:54:30,USB-C Hub,70.0,user_505@example.com
+TXN-C-3109,2026-06-18 16:30:29,Ergonomic Office Chair,500.0,user_547@example.com
+TXN-C-3005,2026-06-03 04:10:59,USB-C Hub,35.0,user_508@example.com
+TXN-C-3077,2026-06-17 20:57:50,Mechanical Keyboard,80.0,user_580@example.com
+TXN-C-3008,2026-06-12 03:59:53,Mechanical Keyboard,80.0,user_536@example.com
+TXN-C-3032,2026-06-02 12:10:00,Noise Cancelling Headphones,300.0,user_559@example.com
+TXN-C-3076,2026-06-03 04:22:03,USB-C Hub,70.0,user_500@example.com
+,2026-06-05 22:33:45,Ergonomic Office Chair,500.0,user_535@example.com
+TXN-C-3029,2026-06-06 11:40:49,Mechanical Keyboard,160.0,user_579@example.com
+TXN-C-3042,2026-06-13 20:04:18,Mechanical Keyboard,80.0,user_540@example.com
+TXN-C-3067,2026-06-14 22:31:12,Noise Cancelling Headphones,150.0,user_517@example.com
+TXN-C-3001,2026-06-09 12:45:44,Noise Cancelling Headphones,150.0,user_530@example.com
+TXN-C-3043,2026-06-04 12:00:04,Wireless Mouse,25.0,user_561@example.com
+TXN-C-3073,2026-06-05 21:10:56,USB-C Hub,70.0,user_502@example.com
+TXN-C-3080,2026-06-15 14:00:40,Wireless Mouse,25.0,user_542@example.com
+TXN-C-3074,2026-06-10 15:32:18,Ergonomic Office Chair,250.0,user_548@example.com
+TXN-C-3010,2026-06-19 11:47:19,Mechanical Keyboard,160.0,user_579@example.com
+TXN-C-3087,2026-06-08 13:56:12,USB-C Hub,70.0,user_533@example.com
+TXN-C-3045,2026-06-12 10:04:26,Noise Cancelling Headphones,150.0,user_595@example.com
+TXN-C-3084,2026-06-14 18:16:06,USB-C Hub,35.0,user_525@example.com
+TXN-C-3036,2026-06-18 09:04:32,USB-C Hub,70.0,user_543@example.com
+,2026-06-15 00:25:03,Noise Cancelling Headphones,300.0,user_583@example.com
+TXN-C-3017,2026-06-05 22:42:08,USB-C Hub,70.0,user_530@example.com
+,2026-06-10 03:29:46,Noise Cancelling Headphones,300.0,user_562@example.com
+TXN-C-3045,2026-06-12 10:04:26,Noise Cancelling Headphones,150.0,user_595@example.com
+TXN-C-3063,2026-06-16 13:52:05,Mechanical Keyboard,80.0,user_571@example.com
+TXN-C-3080,2026-06-15 14:00:40,Wireless Mouse,25.0,user_542@example.com
+TXN-C-3089,2026-06-16 12:26:09,Wireless Mouse,25.0,user_577@example.com
+TXN-C-3096,2026-06-14 11:51:34,USB-C Hub,70.0,user_597@example.com
+TXN-C-3071,2026-06-06 04:02:09,USB-C Hub,70.0,user_573@example.com
+,2026-06-14 13:05:16,Ergonomic Office Chair,250.0,user_519@example.com
+TXN-C-3035,2026-06-20 23:26:02,Mechanical Keyboard,80.0,user_501@example.com
+TXN-C-3101,2026-06-18 22:18:55,Noise Cancelling Headphones,150.0,user_542@example.com
+TXN-C-3027,2026-06-16 23:57:03,Noise Cancelling Headphones,150.0,user_505@example.com
+TXN-C-3056,2026-06-06 15:26:50,Noise Cancelling Headphones,150.0,user_591@example.com
+TXN-C-3107,2026-06-09 12:29:41,Wireless Mouse,50.0,user_555@example.com
+TXN-C-3014,2026-06-11 11:20:56,Noise Cancelling Headphones,300.0,user_583@example.com
+TXN-C-3053,2026-06-02 05:37:40,Noise Cancelling Headphones,150.0,user_524@example.com
+TXN-C-3068,2026-06-15 05:22:34,Mechanical Keyboard,80.0,user_538@example.com
+TXN-C-3097,2026-06-17 12:20:09,USB-C Hub,70.0,user_582@example.com
+TXN-C-3082,2026-06-12 02:45:38,Wireless Mouse,50.0,user_561@example.com
+TXN-C-3039,2026-06-10 01:13:24,Wireless Mouse,25.0,user_573@example.com
+TXN-C-3105,2026-06-17 07:31:47,Wireless Mouse,25.0,user_563@example.com
+TXN-C-3066,2026-06-16 02:50:35,Mechanical Keyboard,80.0,user_568@example.com
+TXN-C-3072,2026-06-18 01:12:07,USB-C Hub,35.0,user_513@example.com
+TXN-C-3047,2026-06-08 06:53:53,Ergonomic Office Chair,500.0,user_541@example.com
+TXN-C-3060,2026-06-07 00:48:09,Ergonomic Office Chair,500.0,user_549@example.com
+TXN-C-3083,2026-06-14 14:21:13,Noise Cancelling Headphones,150.0,user_525@example.com
+TXN-C-3103,2026-06-17 19:32:19,Wireless Mouse,25.0,user_505@example.com
+TXN-C-3015,2026-06-04 22:21:55,USB-C Hub,35.0,user_504@example.com
+TXN-C-3099,2026-06-07 13:04:17,Ergonomic Office Chair,250.0,user_529@example.com
+TXN-C-3013,2026-06-06 03:09:07,USB-C Hub,70.0,user_522@example.com
+TXN-C-3070,2026-06-16 04:28:44,Ergonomic Office Chair,500.0,user_525@example.com
+,2026-06-16 23:51:54,Noise Cancelling Headphones,300.0,user_548@example.com
+,2026-06-19 23:13:28,Noise Cancelling Headphones,150.0,user_508@example.com
+TXN-C-3037,2026-06-16 23:08:41,USB-C Hub,35.0,user_552@example.com
+TXN-C-3028,2026-06-12 15:05:06,Noise Cancelling Headphones,150.0,user_572@example.com
+TXN-C-3075,2026-06-14 02:34:03,Wireless Mouse,25.0,user_578@example.com
+,2026-06-18 14:04:11,USB-C Hub,70.0,user_534@example.com
+TXN-C-3033,2026-06-11 20:20:38,Mechanical Keyboard,160.0,user_525@example.com
+TXN-C-3097,2026-06-17 12:20:09,USB-C Hub,70.0,user_582@example.com
+TXN-C-3016,2026-06-09 19:46:54,USB-C Hub,70.0,user_542@example.com
+TXN-C-3095,2026-06-01 09:13:43,Wireless Mouse,50.0,user_582@example.com
+TXN-C-3052,2026-06-01 06:33:09,Mechanical Keyboard,160.0,user_546@example.com
+TXN-C-3065,2026-06-03 15:49:35,USB-C Hub,70.0,user_536@example.com
+,2026-06-05 18:15:51,Ergonomic Office Chair,250.0,user_537@example.com
+TXN-C-3049,2026-06-10 21:43:22,Noise Cancelling Headphones,300.0,user_564@example.com
+TXN-C-3030,2026-06-07 19:18:16,Noise Cancelling Headphones,300.0,user_586@example.com
+TXN-C-3040,2026-06-11 09:41:58,Wireless Mouse,50.0,user_593@example.com
+TXN-C-3058,2026-06-20 16:20:04,USB-C Hub,70.0,user_596@example.com
+TXN-C-3102,2026-06-11 18:07:17,Ergonomic Office Chair,250.0,user_535@example.com
+TXN-C-3037,2026-06-16 23:08:41,USB-C Hub,35.0,user_552@example.com
+TXN-C-3009,2026-06-14 11:22:48,USB-C Hub,35.0,user_568@example.com
+TXN-C-3104,2026-06-18 02:16:15,Wireless Mouse,50.0,user_573@example.com
+TXN-C-3091,2026-06-10 08:36:14,Wireless Mouse,25.0,user_507@example.com
+TXN-C-3078,2026-06-15 17:40:17,Ergonomic Office Chair,500.0,user_508@example.com
+TXN-C-3020,2026-06-02 20:02:56,USB-C Hub,70.0,user_559@example.com
+TXN-C-3086,2026-06-09 04:59:45,Noise Cancelling Headphones,300.0,user_523@example.com
+TXN-C-3108,2026-06-12 22:53:39,Mechanical Keyboard,160.0,user_517@example.com
+,2026-06-13 06:51:49,Mechanical Keyboard,160.0,user_548@example.com
+TXN-C-3031,2026-06-08 06:23:03,Noise Cancelling Headphones,300.0,user_567@example.com
+TXN-C-3051,2026-06-16 17:12:26,Ergonomic Office Chair,500.0,user_544@example.com
+TXN-C-3062,2026-06-17 06:22:42,Ergonomic Office Chair,500.0,user_529@example.com

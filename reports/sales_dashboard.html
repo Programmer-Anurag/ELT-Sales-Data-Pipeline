@@ -1,0 +1,368 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELT Sales Pipeline Dashboard</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-color: #0b0f19;
+            --card-bg: #151c2c;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border-color: #1e293b;
+            --accent-blue: #3b82f6;
+            --accent-emerald: #10b981;
+            --accent-violet: #8b5cf6;
+            --accent-cyan: #06b6d4;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.5;
+            padding: 2rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2.5rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1.5rem;
+        }
+        
+        h1 {
+            font-size: 2.25rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .timestamp {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+        
+        /* KPI Grid */
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+        
+        .kpi-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 1.5rem;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+        
+        .kpi-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--accent-blue);
+        }
+        
+        .kpi-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+        }
+        
+        .kpi-revenue::after { background-color: var(--accent-emerald); }
+        .kpi-transactions::after { background-color: var(--accent-blue); }
+        .kpi-units::after { background-color: var(--accent-violet); }
+        .kpi-avg::after { background-color: var(--accent-cyan); }
+        
+        .kpi-label {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.5rem;
+        }
+        
+        .kpi-value {
+            font-size: 1.75rem;
+            font-weight: 700;
+        }
+        
+        /* Layout Grids */
+        .dashboard-row {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+        
+        @media (max-width: 900px) {
+            .dashboard-row {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 1.5rem;
+        }
+        
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 1.25rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+        
+        th {
+            color: var(--text-muted);
+            font-weight: 600;
+            font-size: 0.875rem;
+            padding: 0.75rem 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        td {
+            padding: 1rem;
+            font-size: 0.9375rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        tr:last-child td {
+            border-bottom: none;
+        }
+        
+        tr:hover td {
+            background-color: rgba(255, 255, 255, 0.02);
+        }
+        
+        .badge {
+            display: inline-block;
+            padding: 0.25rem 0.5rem;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+        
+        .badge-web { background-color: rgba(59, 130, 246, 0.15); color: #60a5fa; }
+        .badge-retail { background-color: rgba(16, 185, 129, 0.15); color: #34d399; }
+        .badge-mobile { background-color: rgba(139, 92, 246, 0.15); color: #a78bfa; }
+        
+        /* Charts Grid */
+        .charts-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+        
+        @media (max-width: 900px) {
+            .charts-row {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .chart-container {
+            background-color: white;
+            border-radius: 12px;
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+        }
+        
+        .chart-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        
+        .trend-card {
+            grid-column: span 2;
+        }
+        @media (max-width: 900px) {
+            .trend-card {
+                grid-column: span 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <h1>Sales Analytics Dashboard</h1>
+                <p style="color: var(--text-muted)">Automated ELT Pipeline Insights</p>
+            </div>
+            <div class="timestamp">
+                Last updated: <strong>2026-06-23 10:54:21</strong>
+            </div>
+        </header>
+        
+        <!-- KPIs -->
+        <div class="kpi-grid">
+            <div class="kpi-card kpi-revenue">
+                <div class="kpi-label">Total Revenue</div>
+                <div class="kpi-value">$66,700.00</div>
+            </div>
+            <div class="kpi-card kpi-transactions">
+                <div class="kpi-label">Total Transactions</div>
+                <div class="kpi-value">313</div>
+            </div>
+            <div class="kpi-card kpi-units">
+                <div class="kpi-label">Total Units Sold</div>
+                <div class="kpi-value">634</div>
+            </div>
+            <div class="kpi-card kpi-avg">
+                <div class="kpi-label">Average Order Value</div>
+                <div class="kpi-value">$213.10</div>
+            </div>
+        </div>
+        
+        <!-- Channels & Top Products -->
+        <div class="dashboard-row">
+            <div class="card">
+                <div class="card-title">Sales Channel Performance</div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Channel</th>
+                            <th>Transactions</th>
+                            <th>Units Sold</th>
+                            <th>Revenue</th>
+                            <th>Avg Order Value</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+                        <tr>
+                            <td><span class="badge badge-web">Web</span></td>
+                            <td>120</td>
+                            <td>311.0</td>
+                            <td><strong>$32,495.00</strong></td>
+                            <td>$270.79</td>
+                        </tr>
+                        
+                        <tr>
+                            <td><span class="badge badge-retail">Retail</span></td>
+                            <td>94</td>
+                            <td>174.0</td>
+                            <td><strong>$19,335.00</strong></td>
+                            <td>$205.69</td>
+                        </tr>
+                        
+                        <tr>
+                            <td><span class="badge badge-mobile">Mobile</span></td>
+                            <td>99</td>
+                            <td>149.0</td>
+                            <td><strong>$14,870.00</strong></td>
+                            <td>$150.20</td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="card">
+                <div class="card-title">Top Products</div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Units</th>
+                            <th>Revenue</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+                        <tr>
+                            <td><strong>Ergonomic Office Chair</strong></td>
+                            <td>130.0</td>
+                            <td>$32,500.00</td>
+                        </tr>
+                        
+                        <tr>
+                            <td><strong>Noise Cancelling Headphones</strong></td>
+                            <td>111.0</td>
+                            <td>$16,650.00</td>
+                        </tr>
+                        
+                        <tr>
+                            <td><strong>Mechanical Keyboard</strong></td>
+                            <td>113.0</td>
+                            <td>$9,040.00</td>
+                        </tr>
+                        
+                        <tr>
+                            <td><strong>USB-C Hub</strong></td>
+                            <td>151.0</td>
+                            <td>$5,285.00</td>
+                        </tr>
+                        
+                        <tr>
+                            <td><strong>Wireless Mouse</strong></td>
+                            <td>129.0</td>
+                            <td>$3,225.00</td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        
+        <!-- Visualization Row -->
+        <h2 style="margin-bottom: 1.5rem; font-weight: 700;">Charts & Visual Trend Reports</h2>
+        <div class="charts-row">
+            <div class="chart-container">
+                <img src="channel_revenue.png" alt="Revenue by Channel">
+            </div>
+            <div class="chart-container">
+                <img src="product_revenue.png" alt="Top Products by Revenue">
+            </div>
+            <div class="chart-container trend-card">
+                <img src="daily_sales_trend.png" alt="Daily Sales Trend">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+    
